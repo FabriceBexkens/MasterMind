@@ -15,47 +15,20 @@ public class MasterMind {
 		Scanner sc = new Scanner(System.in);
 		int winaar = 0;
 		for (int loop = 1; loop <= 10; loop++) {
-
-			
+            System.out.print("Kies uit de kleuren rood, groen, geel, paars, blauw en orangje.\n");			
 			for(int i = 0; i < 4 ; i++) {
-				System.out.print("voer Pin " + (i + 1));
+				System.out.print("Voer Pin " + (i + 1));
 				rijVakken[i] = sc.next();
 			}
-			
-			if (rijVakken[0].equals(codeMakerCode[0])) {
-				rijcheckVaken[0] = checkPinnen[0];
-			} else if (rijVakken[0].equals(codeMakerCode[1]) || rijVakken[0].equals(codeMakerCode[2])
-					|| rijVakken[0].equals(codeMakerCode[3])) {
-				rijcheckVaken[0] = checkPinnen[1];
+			for(int i = 0; i < 4 ; i++) {
+			if (rijVakken[i].equals(codeMakerCode[0])) {
+				rijcheckVaken[i] = checkPinnen[0];
+			} else if (rijVakken[i].equals(codeMakerCode[1]) || rijVakken[0].equals(codeMakerCode[2])
+					|| rijVakken[i].equals(codeMakerCode[3])) {
+				rijcheckVaken[i] = checkPinnen[1];
 			} else {
-				rijcheckVaken[0] =  checkPinnen[2];
+				rijcheckVaken[i] =  checkPinnen[2];
 			}
-
-			if (rijVakken[1].equals(codeMakerCode[1])) {
-				rijcheckVaken[1] = checkPinnen[0];
-			} else if (rijVakken[1].equals(codeMakerCode[0]) || rijVakken[1].equals(codeMakerCode[2])
-					|| rijVakken[1].equals(codeMakerCode[3])) {
-				rijcheckVaken[1] =  checkPinnen[1];
-			} else {
-				rijcheckVaken[1] = checkPinnen[2];
-			}
-
-			if (rijVakken[2].equals(codeMakerCode[2])) {
-				rijcheckVaken[2] = checkPinnen[0];
-			} else if (rijVakken[2].equals(codeMakerCode[0]) || rijVakken[2].equals(codeMakerCode[1])
-					|| rijVakken[2].equals(codeMakerCode[3])) {
-				rijcheckVaken[2] =  checkPinnen[1];
-			} else {
-				rijcheckVaken[2] = checkPinnen[2];
-			}
-
-			if (rijVakken[3].equals(codeMakerCode[3])) {
-				rijcheckVaken[3] = checkPinnen[0];
-			} else if (rijVakken[3].equals(codeMakerCode[0]) || rijVakken[3].equals(codeMakerCode[1])
-					|| rijVakken[3].equals(codeMakerCode[2])) {
-				rijcheckVaken[3] = checkPinnen[1];
-			} else {
-				rijcheckVaken[3] = checkPinnen[2];
 			}
 
 			System.out.println("antwoord:");
@@ -72,7 +45,7 @@ public class MasterMind {
 		
 			} 	if (winaar != 5) {
 
-				System.out.println("je hebt verloren");
+				System.out.println("Je hebt verloren");
 		}
 
 	}
