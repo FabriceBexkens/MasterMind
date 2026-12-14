@@ -2,16 +2,17 @@ package basisProgamemeren1;
 
 import java.util.Scanner;
 
+
 public class MasterMind {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
-
+		RandomizerCodeMasterMind randomizer = new RandomizerCodeMasterMind();
 		String[] checkPinnen = { "Zwart", "Wit","Leeg" };
 		String[] rijVakken = new String[4];
 		String[] rijcheckVaken = new String[4];
 		String[] pinKleuren = { "Rood", "Groen", "Geel", "Paars", "Blauw", "Oranje" };
-		String[] codeMakerCode = { "Rood", "Groen", "Geel", "Paars" };
+		String[] codeMakerCode = randomizer.Randomizer(pinKleuren);
 		Scanner sc = new Scanner(System.in);
 		int winaar = 0;
 		for (int loop = 1; loop <= 10; loop++) {
